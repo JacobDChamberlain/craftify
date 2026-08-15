@@ -1,0 +1,11 @@
+# Render Blueprint (optional).
+# You can either create the Static Site manually in the dashboard
+# (Build Command: leave empty · Publish Directory: .) or point a
+# Render Blueprint at this repo, which will read this file automatically.
+services:
+  - type: web
+    name: craftify
+    runtime: static
+    buildCommand: "echo 'static site — no build step'"
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: true
